@@ -34,19 +34,7 @@ The project demonstrates practical LLM API integration and end-to-end AI applica
 | Streamlit Session State | Conversation history |
 | Streamlit Community Cloud | Public deployment |
 
-## 🏗️ System Architecture
 
-```mermaid
-flowchart TD
-    A[User Input] --> B[Streamlit Interface - app.py]
-    B --> C[Chatbot Backend - chatbot.py]
-    D[Session State - Chat History] --> C
-    E[System Instructions and Model Parameters] --> C
-    C --> F[Google Gemini API]
-    F --> G[Response and Token Usage]
-    G --> B
-    B --> D
-```
 
 ## 📂 Project Structure
 
@@ -135,7 +123,8 @@ GEMINI_MODEL = "your_available_gemini_model_id"
 
 ## 📸 Application Screenshots
 
-<!-- Add your actual NEXUS AI screenshots here after uploading them to GitHub. -->
+<img width="1518" height="715" alt="image" src="https://github.com/user-attachments/assets/44625d0a-5e93-432e-8b94-2a2789a33f8c" />
+
 
 ## 🎯 Learning Outcomes
 
