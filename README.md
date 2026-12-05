@@ -1,8 +1,6 @@
 # ✨ NEXUS AI — Your Intelligent AI Companion
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google-Gemini_API-4285F4)
+
 
 ## 📌 Project Overview
 
