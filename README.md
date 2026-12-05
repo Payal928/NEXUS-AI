@@ -110,7 +110,7 @@ Gemini response metadata is used to monitor token consumption. The application s
 To deploy:
 
 1. Push the project to GitHub without the `.env` file.
-2. Open [Streamlit Community Cloud](https://share.streamlit.io/).
+2. Open [[Streamlit Community Cloud](https://share.streamlit.io/)](https://nexus-ai-rknaddp5ac6tcsxkxixcig.streamlit.app/).
 3. Select the repository, branch and `app.py` as the main file.
 4. Add the following under Advanced settings → Secrets:
 
